@@ -1,6 +1,4 @@
-/*
- Exercício 16/11 : Modifique a função preencherVetor para que a função rand seja fornecida por parâmetro.
-*/
+ /*Exercício 16/11 : Modifique a função preencherVetor para que a função rand seja fornecida por parâmetro.*/
 
 #include <stdio.h>
 #include <stdlib.h>
