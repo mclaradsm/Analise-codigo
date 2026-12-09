@@ -1,22 +1,9 @@
-/*
- Trabalho individual - Auditoria da funcao randn (LP 2026.2)
- Programa unico (sem varios arquivos): histograma + geradores + testes +
- programa da aula (original e corrigido).
-
- Compilar:  gcc -Wall -o auditoria auditoria.c -lm
- Executar:  ./auditoria <modo> <tamanhoVetor> <classes>
-
- Modos:
+/*Modos:
    0 : rand                         (teste: deve ser PLANO)
    1 : soma12                       (teste: deve ser SINO)
    2 : randn direto                 (teste: deve ser SINO)
    3 : programa da aula ORIGINAL    (preencherVetor com fg()%q)  -> sai plano (ERRADO)
    4 : programa da aula CORRIGIDO   (preencherVetor com escala)  -> sai em sino
-
- Exemplos:
-   ./auditoria 0 100000 20
-   ./auditoria 3 100000 10
-   ./auditoria 4 100000 20
 */
 
 #include <stdio.h>
